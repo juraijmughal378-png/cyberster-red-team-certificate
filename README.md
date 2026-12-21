@@ -17,6 +17,9 @@ flowchart LR
 > [!IMPORTANT]
 > 🚦 **About:** ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 
+<p align="center"><img src="Congratulations%20Juraij%20Sadaqat_page-0001.jpg" width="800" alt="Certificate page 1"></p>
+<p align="center"><img src="Congratulations%20Juraij%20Sadaqat_page-0002.jpg" width="800" alt="Certificate page 2"></p>
+
 ## 🤔 Why
 
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
